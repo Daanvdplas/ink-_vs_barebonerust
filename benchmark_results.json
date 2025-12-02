@@ -1,8 +1,8 @@
 {
-  "timestamp": "2025-12-02T13:35:15.409Z",
+  "timestamp": "2025-12-02T14:03:59.808Z",
   "network": "paseo",
-  "bareRustContract": "0xD35e3F0f7a16Fec592A37756e6D123d256549af0",
-  "inkContract": "0xf5F73920468E39036E4FAe6999E21648bB6e570F",
+  "bareRustContract": "0xcc1F6224b5146A189Cf171b5EeC4747A6Df8d5C7",
+  "inkContract": "0x4120C95dA45395D6F4F8C566B8085782e3943623",
   "caller": "0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac",
   "results": [
     {
@@ -10,68 +10,68 @@
       "type": "write",
       "bareRustGas": "348939270",
       "inkGas": "311312620",
-      "bareRustTx": "0x905b66fafbf565f9699692465206f717dc3c415959ee80f0b220f69a6e84fc53",
-      "inkTx": "0x77ec14478448952f447b5c84e2c4da8af9eb28264c0ffc386b9c804270809667"
+      "bareRustTx": "0xdaccab446bffa724894dbfc6aaf7f532ec2372baf7809cebb7436abf4ac02e55",
+      "inkTx": "0xc9c893fdca0c383ec82653288977d20d1928ef8a9577b11a608fbb8929cd02aa"
     },
     {
       "function": "startSet",
       "type": "write",
       "bareRustGas": "364561210",
       "inkGas": "342677060",
-      "bareRustTx": "0xedeb7c2d5ce997eb23f427dae621b1d2fe4c030887193ae1f4eee83378674389",
-      "inkTx": "0x9c7ef4dd4d4fd31ffaa57593007174403f30acb9346d39a1aaa7ccc691846984"
+      "bareRustTx": "0x84fac497f9412e1d9fdeface90981abb68a48a4e03e744cd8cd8da5ccf58168f",
+      "inkTx": "0x06961a797ac67f70ea6086cf31f991345f834120baeb0f29c0311dab4cc452c9"
     },
     {
       "function": "addSong (1st)",
       "type": "write",
       "bareRustGas": "382608390",
       "inkGas": "407738090",
-      "bareRustTx": "0xcab908cc3762e2ededf905ca5bf1fd481cd907f79932b2f9e074cf1d92364c22",
-      "inkTx": "0x468bab1c246ac462a3c778446812e6381288e4d03ec51a0021a6834e84a75396"
+      "bareRustTx": "0x591565b305b9c3b7be846174fbac9275c3dc087d6c6dc5eb4780e064144c26ac",
+      "inkTx": "0x19c3f84f9be024acaaec51df8dc5fe150b675cbb2b7f5abadcef856530e464ab"
     },
     {
       "function": "addSong (2nd)",
       "type": "write",
       "bareRustGas": "382620600",
       "inkGas": "407835750",
-      "bareRustTx": "0x8a2f83bc3d238730792e457700c26c748190aa92a9a1ff9c9242ed7aaf8feb8e",
-      "inkTx": "0xc67826dcd6e44b0c3849308b12152613923722949d9738e313ca2cf0573b2b51"
+      "bareRustTx": "0x0187e68034532d05c71de57f79abead9f4d46b9001cd4303b01d406dc2bbb192",
+      "inkTx": "0xe424566fcd3c56bf18c9f25dd4fc495fb9c21265c55241e87ba63ae73f7a4f4d"
     },
     {
       "function": "vote",
       "type": "write",
-      "bareRustGas": "396585630",
+      "bareRustGas": "397585630",
       "inkGas": "422716850",
-      "bareRustTx": "0xa525ca37aec8dd1283961b975854b295898bdb193d5e781754a757d509548507",
-      "inkTx": "0xf10420e2dbe2205b5e7756c0cdad6383211029fef818b8290d1be62ff4ab0068"
+      "bareRustTx": "0x838dd34789e8a24f03a32d8e29549398f29145f7655e70ab25f05b08a7670c3a",
+      "inkTx": "0x6577f85d95663212cbd6f4ccae705733e6ace9150d3335f3bf704777c97e82f2"
     },
     {
       "function": "setDjMetadata",
       "type": "write",
       "bareRustGas": "383306510",
       "inkGas": "408436210",
-      "bareRustTx": "0x4bc4208ec90f05fe6f0f7add29c80ea857254799e13960e41078349e95d0aaa6",
-      "inkTx": "0x43c2375ce545d3983475db6580acf55f4c078a976a5eeb2eb196d78dbc72aca7"
+      "bareRustTx": "0x8680d2ba740cebd4cbf885be43f5b1a3a0dcdb8119b0ecb9f61907abd5f47d74",
+      "inkTx": "0x94ec32b5362b61e65d28f67fb021662e7bbd3018553841bc67d6a2be021f1ac2"
     },
     {
       "function": "clearVotes",
       "type": "write",
       "bareRustGas": "319341610",
       "inkGas": "328832580",
-      "bareRustTx": "0x3fa23e34510f15734d78361bc8937d8c4130da31a9951694eb99455aa6502bad",
-      "inkTx": "0xf6355d65587758273a76e0ac681045fbe9a803941331212e9262a7b9a65ba719"
+      "bareRustTx": "0x9c9b9f1d20de0f43e400e82c79d3ef8c6c0c88f1ee347a8fa3d018b5ff4c2e96",
+      "inkTx": "0x9abea3bd3333d43b7775084030dd80fb4af750792f99243048e7fa260029516f"
     },
     {
       "function": "stopSet",
       "type": "write",
       "bareRustGas": "348954520",
       "inkGas": "327088680",
-      "bareRustTx": "0xa70b863ca48fb160caff362410e49f8b2f3660d76a28daf256cbdddbafd6e4d3",
-      "inkTx": "0x3ba522ff00151889ce703ca5da7754e3110d56c4a70bf71f2b70880d5ae9f2bf"
+      "bareRustTx": "0xcf4e4e40a85265bb96ad8577e5060ea9ba9eaf304a6553cd8ea42297c07a43dd",
+      "inkTx": "0xfec377f09f317236ea8b6a1ba5f908049ccebd55ec2c8434c3412dd7609472b1"
     }
   ],
   "totals": {
-    "bareRust": "2926917740",
+    "bareRust": "2927917740",
     "ink": "2956637840"
   }
 }

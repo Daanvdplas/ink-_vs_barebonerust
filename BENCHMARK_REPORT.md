@@ -10,20 +10,21 @@
 
 | Metric | Bare Rust | ink! | Difference |
 |--------|-----------|------|------------|
-| **Binary Size** | 37,647 bytes | 34,671 bytes | ink! 8% smaller |
-| **Optimized Size** | 36.8 KB | 27.2 KB | ink! 26% smaller |
+| **Binary Size** | 39,250 bytes | 34,671 bytes | ink! 12% smaller |
 | **Total Lines** | 969 | 319 | ink! 3.0x less |
 | **Non-Empty Lines** | 850 | 274 | ink! 3.1x less |
 | **Total Functions** | 57 | 36 | ink! 37% fewer |
-| **RISC-V Instructions** | 10,170 | 9,089 | ink! 11% fewer |
-| **Build Time (clean)** | 29s | 205s | Bare Rust 7x faster |
-| **Dependencies** | 42 crates | 749 crates | ink! 18x more |
-| **Avg Write Gas** | ~361M | ~365M | ~1% difference |
+| **RISC-V Instructions** | 10,301 | 9,089 | ink! 12% fewer |
+| **Build Time (clean)** | ~30s | ~200s | Bare Rust 7x faster |
+| **Dependencies** | 37 crates | 749 crates | ink! 20x more |
+| **Avg Write Gas** | ~366M | ~370M | ~1% difference |
 | **Deployment Gas** | 39.0B | 34.8B | ink! 11% cheaper |
 
 ---
 
 ## 1. Code Metrics
+
+*Measured using `wc -l` for total lines and `grep -cv '^[[:space:]]*$'` for non-empty lines.*
 
 ### 1.1 Lines of Code
 
@@ -58,43 +59,66 @@
 
 ## 2. Binary Size & Compilation
 
+*Binary sizes measured with `ls -la` on `.polkavm` files after `--release` build.*
+
 ### 2.1 Binary Output
 
 | Contract | Size (bytes) | Size (KB) |
 |----------|-------------|-----------|
-| Bare Rust | 37,647 | 36.8 KB |
+| Bare Rust | 39,250 | 38.3 KB |
 | ink! | 34,671 | 33.9 KB |
-| **Difference** | **+2,976** | **+8.6%** |
+| **Difference** | **+4,579** | **+13%** |
 
 **Finding:** ink! produces a smaller binary despite its higher-level abstractions.
 
-### 2.2 RISC-V Disassembly
+### 2.2 Binary Optimization
+
+*Pre-optimization measured before `--strip` (bare Rust) and from `pop build` output (ink!).*
+
+| Stage | Bare Rust | ink! |
+|-------|-----------|------|
+| Pre-optimization | 47,849 bytes (46.7 KB) | 127,590 bytes (124.6 KB) |
+| Final Binary | 39,250 bytes (38.3 KB) | 34,671 bytes (33.9 KB) |
+| **Reduction** | **18%** | **73%** |
+
+**Analysis:**
+- Bare Rust uses `polkatool link --strip` which removes debug symbols (18% reduction)
+- ink! applies aggressive PolkaVM optimization passes (73% reduction)
+- ink! starts larger but optimizes down to a smaller final binary
+
+### 2.3 RISC-V Disassembly
+
+*Measured with `polkatool disassemble` on final `.polkavm` files.*
 
 | Metric | Bare Rust | ink! |
 |--------|-----------|------|
-| Instructions | 10,170 | 9,089 |
-| Code Size | 31,558 bytes | 29,319 bytes |
+| Instructions | 10,301 | 9,089 |
+| Code Size | 32,688 bytes | 29,319 bytes |
 | RO Data | 1,004 bytes | 484 bytes |
 | Stack Size | 8,192 bytes | 8,192 bytes |
 
-**Analysis:** ink! generates 11% fewer instructions and uses 52% less read-only data.
+**Analysis:** ink! generates 12% fewer instructions and uses 52% less read-only data.
 
-### 2.3 Build Time (Clean Build)
+### 2.4 Build Time (Clean Build)
+
+*Measured with `time` after `cargo clean`. ink! built with `pop build --release --metadata solidity`.*
 
 | Phase | Bare Rust | ink! |
 |-------|-----------|------|
-| Total Build Time | **29.1s** | **205.6s** |
-| Ratio | **baseline** | **7.1x slower** |
+| Total Build Time | ~30s | ~200s |
+| Ratio | **baseline** | **~7x slower** |
 
 **Note:** ink! build includes metadata generation phase. Incremental builds are much faster.
 
-### 2.4 Dependencies
+### 2.5 Dependencies
+
+*Counted with `grep -c '^\[\[package\]\]' Cargo.lock`.*
 
 | Metric | Bare Rust | ink! |
 |--------|-----------|------|
 | Direct Dependencies | 4 | 3 |
-| Total Crates (Cargo.lock) | **42** | **749** |
-| Ratio | **baseline** | **17.8x more** |
+| Total Crates (Cargo.lock) | **37** | **749** |
+| Ratio | **baseline** | **20x more** |
 
 **Bare Rust Direct Dependencies:**
 - `polkavm-derive` - Export macros
@@ -282,17 +306,17 @@ Both use panic-based error handling. ink! additionally supports `Result<T, E>` r
 | Category | Winner | Notes |
 |----------|--------|-------|
 | **Code Size** | ink! | 3x fewer lines |
-| **Binary Size** | ink! | 8% smaller |
-| **Instructions** | ink! | 11% fewer RISC-V instructions |
+| **Binary Size** | ink! | 11% smaller |
+| **Instructions** | ink! | 12% fewer RISC-V instructions |
 | **Build Time** | Bare Rust | 7x faster compilation |
-| **Dependencies** | Bare Rust | 18x fewer crates |
-| **Boilerplate** | ink! | 45% of bare Rust is boilerplate |
+| **Dependencies** | Bare Rust | 20x fewer crates |
+| **Boilerplate** | ink! | ~45% of bare Rust is boilerplate |
 | **Type Safety** | ink! | Compile-time vs runtime |
 | **Testing** | ink! | Built-in framework |
 | **Control** | Bare Rust | Full low-level access |
 | **Learning Curve** | ink! | Familiar Rust patterns |
 | **Gas Cost** | Tie | ~1% difference (operation dependent) |
-| **Deployment Cost** | ink! | 10% cheaper deployment |
+| **Deployment Cost** | ink! | 11% cheaper deployment |
 
 ---
 
@@ -321,16 +345,20 @@ Both use panic-based error handling. ink! additionally supports `Result<T, E>` r
 ## 11. Methodology
 
 ### Data Collection
-- **Binary sizes**: Measured after release build with `--release` flag and `polkatool link --strip`
-- **Line counts**: Using `wc -l` and `grep -v '^[[:space:]]*$'`
-- **Function counts**: Using `grep -c 'fn '`
-- **Build times**: Clean build from `cargo clean` with `time` command
-- **Dependencies**: Counting `[[package]]` entries in `Cargo.lock`
-- **Disassembly**: Using `polkatool disassemble` on compiled `.polkavm` files
+| Metric | Command |
+|--------|---------|
+| Binary sizes | `ls -la *.polkavm` after release build |
+| Pre-optimization | `polkatool link` without `--strip` (bare Rust), `pop build` output (ink!) |
+| Line counts | `wc -l` (total), `grep -cv '^[[:space:]]*$'` (non-empty) |
+| Function counts | `grep -c 'fn '` |
+| RISC-V disassembly | `polkatool disassemble *.polkavm` |
+| Build times | `time` after `cargo clean` |
+| Dependencies | `grep -c '^\[\[package\]\]' Cargo.lock` |
+| Gas costs | `receipt.gasUsed` from ethers.js transactions |
 
 ### Environment
 - **Platform**: macOS Darwin 24.1.0 (Apple Silicon)
-- **Rust**: nightly-2025-04-25 (bare Rust), stable (ink!)
+- **Rust**: nightly-2024-11-19 (bare Rust), stable (ink!)
 - **ink! Version**: 6.0.0-beta.1
 - **Pop CLI**: Latest
 
@@ -343,6 +371,8 @@ Both use panic-based error handling. ink! additionally supports `Result<T, E>` r
 
 ## 12. On-Chain Gas Benchmarks
 
+*Gas measured via `receipt.gasUsed` from ethers.js v6 transactions on Paseo TestNet.*
+
 Gas benchmarks were performed on **Paseo TestNet** (Chain ID: 420420422) using eth-rpc with both contracts deployed and interacted via Ethereum-style transactions.
 
 ### 12.1 Gas Comparison: Bare Rust vs ink!
@@ -353,7 +383,7 @@ Gas benchmarks were performed on **Paseo TestNet** (Chain ID: 420420422) using e
 | **startSet** | 364,561,210 | 342,677,060 | -6.0% | ink! |
 | **addSong (1st)** | 382,608,390 | 407,738,090 | +6.6% | Bare Rust |
 | **addSong (2nd)** | 382,620,600 | 407,835,750 | +6.6% | Bare Rust |
-| **vote** | 396,585,630 | 422,716,850 | +6.6% | Bare Rust |
+| **vote** | 397,585,630 | 422,716,850 | +6.3% | Bare Rust |
 | **setDjMetadata** | 383,306,510 | 408,436,210 | +6.6% | Bare Rust |
 | **clearVotes** | 319,341,610 | 328,832,580 | +3.0% | Bare Rust |
 | **stopSet** | 348,954,520 | 327,088,680 | -6.3% | ink! |
@@ -416,8 +446,8 @@ See [README.md](./README.md) for step-by-step instructions.
 - **Network**: Paseo TestNet (Chain ID: 420420422)
 - **RPC**: https://testnet-passet-hub-eth-rpc.polkadot.io
 - **Date**: December 2, 2025
-- **Bare Rust Contract**: `0xD35e3F0f7a16Fec592A37756e6D123d256549af0`
-- **ink! Contract**: `0xf5F73920468E39036E4FAe6999E21648bB6e570F`
+- **Bare Rust Contract**: `0xcc1F6224b5146A189Cf171b5EeC4747A6Df8d5C7`
+- **ink! Contract**: `0x4120C95dA45395D6F4F8C566B8085782e3943623`
 
 ---
 

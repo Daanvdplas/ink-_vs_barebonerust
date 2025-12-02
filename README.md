@@ -75,7 +75,7 @@ cd ../..
 **ink!:**
 ```bash
 cd mixocracy/mixocracy-contract-ink
-pop build --release
+pop build --release --metadata solidity
 cd ../..
 ```
 
