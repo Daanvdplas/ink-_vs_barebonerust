@@ -66,11 +66,7 @@ cd ../..
 ### 3. Build the Contracts
 
 **Bare Rust:**
-```bash
-cd mixocracy/mixocracy-contract
-./build.sh
-cd ../..
-```
+Don't build, the binary has to be used that is provided (couldn't get it to work with rebuilding)
 
 **ink!:**
 ```bash
