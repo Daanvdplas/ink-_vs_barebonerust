@@ -4,7 +4,7 @@ A side-by-side comparison of two approaches to building Polkadot smart contracts
 - **Bare Rust**: Low-level PolkaVM contract with manual ABI encoding and storage management
 - **ink!**: High-level framework with automatic code generation
 
-Both implementations use the same contract: **Mixocracy**, a decentralized DJ voting platform with 25 public functions.
+Both implementations use the same contract: **Mixocracy**, a decentralized DJ voting platform with 25 public functions. Obtained from here: https://github.com/lovelaced/mixocracy
 
 ## Results
 
