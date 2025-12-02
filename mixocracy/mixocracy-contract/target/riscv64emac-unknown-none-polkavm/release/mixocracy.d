@@ -1,0 +1,1 @@
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract/target/riscv64emac-unknown-none-polkavm/release/mixocracy: /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract/src/lib.rs

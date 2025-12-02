@@ -1,0 +1,9 @@
+{
+  "address": "0x375640Cf3e53d2F7DBDeAe31127889d0adF2A403",
+  "deploymentTx": "0x6342e8db2c28af488d54785287378f0483fdd001bfdec00be44aead4a21f0a68",
+  "deployer": "0x953701ef658cf531DAD9E23E5eF32dDA6D6A4467",
+  "owner": "0x953701ef658cf531DAD9E23E5eF32dDA6D6A4467",
+  "timestamp": "2025-08-29T15:05:15.890Z",
+  "network": "westend",
+  "rpcUrl": "https://westend-asset-hub-eth-rpc.polkadot.io"
+}

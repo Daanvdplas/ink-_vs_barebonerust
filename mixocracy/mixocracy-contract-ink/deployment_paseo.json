@@ -1,0 +1,10 @@
+{
+  "address": "0x4120C95dA45395D6F4F8C566B8085782e3943623",
+  "deploymentTx": "0xea5d5c551f5d60c9d43e30a2bc02f93a30236f4aae75ec3aa9fd83ea7343bf2d",
+  "deployer": "0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac",
+  "timestamp": "2025-12-02T14:01:51.989Z",
+  "network": "paseo",
+  "chainId": "420420422",
+  "rpcUrl": "https://testnet-passet-hub-eth-rpc.polkadot.io",
+  "blockExplorer": "https://blockscout-passet-hub.parity-testnet.parity.io/address/0x4120C95dA45395D6F4F8C566B8085782e3943623"
+}

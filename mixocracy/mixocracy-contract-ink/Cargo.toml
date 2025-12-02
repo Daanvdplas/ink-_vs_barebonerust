@@ -1,0 +1,37 @@
+[package]
+name = "mixocracy_contract_ink"
+version = "0.1.0"
+edition = "2021"
+publish = false
+authors = ["Mixocracy"]
+
+[lib]
+name = "mixocracy_contract_ink"
+path = "lib.rs"
+
+[dependencies]
+ink = { version = "6.0.0-beta.1", default-features = false }
+scale = { package = "parity-scale-codec", version = "3", default-features = false, features = ["derive"] }
+scale-info = { version = "2", default-features = false, features = ["derive"] }
+
+[dev-dependencies]
+ink_e2e = { version = "6.0.0-beta.1", default-features = false }
+
+[features]
+default = ["std"]
+std = [
+    "ink/std",
+    "scale/std",
+    "scale-info/std",
+]
+ink-as-dependency = []
+e2e-tests = []
+
+[package.metadata.ink-lang]
+abi = "sol"
+
+[lints.rust.unexpected_cfgs]
+level = "warn"
+check-cfg = [
+    'cfg(ink_abi, values("ink", "Sol", "ALL"))'
+]

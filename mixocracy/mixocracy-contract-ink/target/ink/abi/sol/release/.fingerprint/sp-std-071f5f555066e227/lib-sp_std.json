@@ -1,0 +1,1 @@
+{"rustc":16243257175721966122,"features":"[]","declared_features":"[\"default\", \"std\"]","target":2900591743046169384,"profile":400796243174279125,"path":16416803373632395879,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/sp-std-071f5f555066e227/dep-lib-sp_std","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}

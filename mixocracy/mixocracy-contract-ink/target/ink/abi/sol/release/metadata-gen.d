@@ -1,0 +1,1 @@
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/metadata-gen: /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/lib.rs /private/var/folders/32/t119h4g16mq5jrlm7f4_shhm0000gp/T/cargo-contract_FBcHE3/.ink/metadata_gen/main.rs

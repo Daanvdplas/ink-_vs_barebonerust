@@ -1,0 +1,1 @@
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/rustc_wrapper/target/release/rustc_wrapper: /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/rustc_wrapper/main.rs

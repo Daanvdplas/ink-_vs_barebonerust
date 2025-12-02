@@ -1,0 +1,12 @@
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/deps/linkme-969b1e8b70919ab7.d: /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/lib.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/distributed_slice.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/private.rs /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/build/linkme-17e5064849323c0e/out/private.rs
+
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/deps/liblinkme-969b1e8b70919ab7.rlib: /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/lib.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/distributed_slice.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/private.rs /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/build/linkme-17e5064849323c0e/out/private.rs
+
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/deps/liblinkme-969b1e8b70919ab7.rmeta: /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/lib.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/distributed_slice.rs /Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/private.rs /Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/build/linkme-17e5064849323c0e/out/private.rs
+
+/Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/lib.rs:
+/Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/distributed_slice.rs:
+/Users/R0GUE/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linkme-0.3.35/src/private.rs:
+/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/build/linkme-17e5064849323c0e/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/R0GUE/Documents/Code/R0GUE/ink-_vs_barebonerust/mixocracy/mixocracy-contract-ink/target/ink/abi/sol/release/build/linkme-17e5064849323c0e/out
