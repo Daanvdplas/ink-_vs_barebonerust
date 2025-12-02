@@ -1,0 +1,77 @@
+{
+  "timestamp": "2025-12-02T13:35:15.409Z",
+  "network": "paseo",
+  "bareRustContract": "0xD35e3F0f7a16Fec592A37756e6D123d256549af0",
+  "inkContract": "0xf5F73920468E39036E4FAe6999E21648bB6e570F",
+  "caller": "0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac",
+  "results": [
+    {
+      "function": "registerDj",
+      "type": "write",
+      "bareRustGas": "348939270",
+      "inkGas": "311312620",
+      "bareRustTx": "0x905b66fafbf565f9699692465206f717dc3c415959ee80f0b220f69a6e84fc53",
+      "inkTx": "0x77ec14478448952f447b5c84e2c4da8af9eb28264c0ffc386b9c804270809667"
+    },
+    {
+      "function": "startSet",
+      "type": "write",
+      "bareRustGas": "364561210",
+      "inkGas": "342677060",
+      "bareRustTx": "0xedeb7c2d5ce997eb23f427dae621b1d2fe4c030887193ae1f4eee83378674389",
+      "inkTx": "0x9c7ef4dd4d4fd31ffaa57593007174403f30acb9346d39a1aaa7ccc691846984"
+    },
+    {
+      "function": "addSong (1st)",
+      "type": "write",
+      "bareRustGas": "382608390",
+      "inkGas": "407738090",
+      "bareRustTx": "0xcab908cc3762e2ededf905ca5bf1fd481cd907f79932b2f9e074cf1d92364c22",
+      "inkTx": "0x468bab1c246ac462a3c778446812e6381288e4d03ec51a0021a6834e84a75396"
+    },
+    {
+      "function": "addSong (2nd)",
+      "type": "write",
+      "bareRustGas": "382620600",
+      "inkGas": "407835750",
+      "bareRustTx": "0x8a2f83bc3d238730792e457700c26c748190aa92a9a1ff9c9242ed7aaf8feb8e",
+      "inkTx": "0xc67826dcd6e44b0c3849308b12152613923722949d9738e313ca2cf0573b2b51"
+    },
+    {
+      "function": "vote",
+      "type": "write",
+      "bareRustGas": "396585630",
+      "inkGas": "422716850",
+      "bareRustTx": "0xa525ca37aec8dd1283961b975854b295898bdb193d5e781754a757d509548507",
+      "inkTx": "0xf10420e2dbe2205b5e7756c0cdad6383211029fef818b8290d1be62ff4ab0068"
+    },
+    {
+      "function": "setDjMetadata",
+      "type": "write",
+      "bareRustGas": "383306510",
+      "inkGas": "408436210",
+      "bareRustTx": "0x4bc4208ec90f05fe6f0f7add29c80ea857254799e13960e41078349e95d0aaa6",
+      "inkTx": "0x43c2375ce545d3983475db6580acf55f4c078a976a5eeb2eb196d78dbc72aca7"
+    },
+    {
+      "function": "clearVotes",
+      "type": "write",
+      "bareRustGas": "319341610",
+      "inkGas": "328832580",
+      "bareRustTx": "0x3fa23e34510f15734d78361bc8937d8c4130da31a9951694eb99455aa6502bad",
+      "inkTx": "0xf6355d65587758273a76e0ac681045fbe9a803941331212e9262a7b9a65ba719"
+    },
+    {
+      "function": "stopSet",
+      "type": "write",
+      "bareRustGas": "348954520",
+      "inkGas": "327088680",
+      "bareRustTx": "0xa70b863ca48fb160caff362410e49f8b2f3660d76a28daf256cbdddbafd6e4d3",
+      "inkTx": "0x3ba522ff00151889ce703ca5da7754e3110d56c4a70bf71f2b70880d5ae9f2bf"
+    }
+  ],
+  "totals": {
+    "bareRust": "2926917740",
+    "ink": "2956637840"
+  }
+}
